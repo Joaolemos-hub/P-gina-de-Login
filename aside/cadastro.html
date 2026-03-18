@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="flex-container">
+        <h1>Cadastro de clientes</h1>
+        <p>Complete suas informações</p>
+    </div>
+
+    <form class="container">
+        <fieldset>
+            <div>
+                <label for="nome">Nome*</label>
+                <input type="text" id="nome" name="nome">
+                <div>"Nome" não pode ficar em branco.</div>
+            </div>
+
+            <div>
+                <label for="sobrenome">Sobrenome</label>
+                <input type="text" id="sobrenome" name="sobrenome">
+            </div>
+            
+            <div>
+                <label for="email">E-mail*</label>
+                <input type="email" id="email" name="email">
+                <div>"Email" não pode ficar em branco.</div>
+            </div>
+
+            <div>
+                <label for="password">Senha*</label>
+                <input type="password" id="senha" name="senha">
+                <div>"Senha" não pode ficar em branco.</div>
+            </div>
+
+            <div>
+                <label for="password">Confirme a senha*</label>
+                <input type="password" id="confirme a senha" name="confirme a senha">
+                <div>"Confirme a senha" não pode ficar em branco.</div>
+            </div>
+
+            <div>
+                <label for="text">Empresa</label>
+                <input type="text" id="empresa" name="empresa">
+            </div>
+
+            <div>
+                <label for="text">Profissão*</label>
+                <select name="profissão" id="p5">
+                    <option value="em branco"></option>
+                    <option value="arquiteto">Arquiteto</option>
+                    <option value="artista">Artista 3D</option>
+                    <option value="designer de Interiores">Designer de Interiores</option>
+                    <option value="outro">Outro</option>
+                </select>
+                <div>"Profissão" não pode ficar em branco.</div>
+            </div>
+
+            <div>
+                <label for="text">Empresa</label>
+                <input type="text" id="empresa" name="empresa">
+            </div>
+
+            <div>        
+                <label for="país">País:</label>
+                <select name="profissão" id="p5">
+                    <option value="em branco"></option>
+                    <option value="brasil">Brasil</option>
+                    <option value="irlanda do norte">Irlanda do Norte</option>
+                    <option value="argentina">Argentina</option>
+                    <option value="outro">Outro</option>
+                </select>
+                <div>"País" não pode ficar em branco.</div>
+            </div> 
+
+            <div>        
+                <label for="telefone">Telefone:</label>
+                <input type="tel" id="telefone" name="telefone">
+            </div> 
+
+            <div>        
+                <label for="cidade">Cidade:</label>
+                <input type="text" id="cidade" name="cidade">
+            </div>    
+                <button type="submit" value="cadastre-se">Cadastre-se </button>
+       </fieldset>
+   </form>
+        
+    
+</body>
+</html>
